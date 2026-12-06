@@ -1,3 +1,7 @@
+[![make.fun bounty](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/fishchipssss/tiny-checkers/rank.svg)
+![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/fishchipssss/tiny-checkers/reward.svg)
+
 # tiny-checkers — 4 KB English draughts engine
 
 Self-contained English draughts (checkers) engine in a single `main.py`
